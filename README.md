@@ -72,12 +72,6 @@
 
 <br />
 
-<div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Emaj77&theme=tokyo-night&bg_color=1a1b27&color=a9b1d6&line=7aa2f7&point=bb9af7&area=true&area_color=7aa2f7&hide_border=true" alt="Activity Graph" />
-</div>
-
-<br />
-
 ---
 
 ### 🐍 Contribution Snake
