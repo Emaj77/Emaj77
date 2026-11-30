@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b4261,100:7aa2f7&height=200&section=header&text=YuhengCai&fontSize=52&fontColor=c0caf5&fontAlignY=38&desc=AI%20%26%20Agent%20Builder%20%C2%B7%20Full-Stack%20Developer&descSize=18&descAlignY=60&descColor=a9b1d6&animation=fadeIn" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b4261,100:7aa2f7&height=200&section=header&text=YuhengCai&fontSize=52&fontColor=c0caf5&fontAlignY=38&desc=AI%20%2F%20Agent%20Builder%20%C2%B7%20Full-Stack%20Developer&descSize=18&descAlignY=60&descColor=a9b1d6&animation=fadeIn" alt="Header Banner" />
 </div>
 
 <!-- Typing SVG -->
@@ -41,15 +41,15 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift,ts,js,flutter,dart,py,rust,nodejs&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=swift,ts,js,flutter,dart,py,rust,nodejs&theme=light" />
-    <img src="https://skillicons.dev/icons?i=swift,ts,js,flutter,dart,py,rust,nodejs&theme=dark" alt="Languages & Frameworks" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift%2Cts%2Cjs%2Cflutter%2Cdart%2Cpy%2Crust%2Cnodejs&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=swift%2Cts%2Cjs%2Cflutter%2Cdart%2Cpy%2Crust%2Cnodejs&theme=light" />
+    <img src="https://skillicons.dev/icons?i=swift%2Cts%2Cjs%2Cflutter%2Cdart%2Cpy%2Crust%2Cnodejs&theme=dark" alt="Languages & Frameworks" />
   </picture>
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,docker,git,github,bash,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,docker,git,github,bash,vscode&theme=light" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,docker,git,github,bash,vscode&theme=dark" alt="Tools & Platforms" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cdocker%2Cgit%2Cgithub%2Cbash%2Cvscode&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cdocker%2Cgit%2Cgithub%2Cbash%2Cvscode&theme=light" />
+    <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cdocker%2Cgit%2Cgithub%2Cbash%2Cvscode&theme=dark" alt="Tools & Platforms" />
   </picture>
 </div>
 
@@ -60,7 +60,7 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=Emaj77&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6" alt="GitHub Stats" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=Emaj77&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=a9b1d6" alt="GitHub Stats" />
   <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Emaj77&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=a9b1d6" alt="Top Languages" />
 </div>
 
