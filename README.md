@@ -74,6 +74,16 @@
 
 ---
 
+### 🧊 3D Contribution Calendar
+
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Emaj77/Emaj77/output-3d-contrib/profile-tokyo-night.svg" alt="3D GitHub Contribution Calendar" />
+</div>
+
+<br />
+
+---
+
 ### 🐍 Contribution Snake
 
 <div align="center">
